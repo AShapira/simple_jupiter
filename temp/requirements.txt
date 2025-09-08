@@ -1,0 +1,41 @@
+# Core Jupyter environment
+jupyter
+notebook
+ipykernel
+
+# Data wrangling & storage
+pandas
+numpy
+duckdb
+polars  # optional: lightning-fast dataframe engine with DuckDB integration
+jupysql # SQL magic for Jupyter notebooks
+
+# Visualization
+matplotlib
+seaborn
+plotly  # interactive visualizations
+folium   # simple leaflet maps in notebooks
+
+# GIS Core
+geopandas
+shapely
+fiona
+pyproj
+rtree
+
+# Raster & remote sensing
+rasterio
+rioxarray
+xarray
+
+# Geospatial databases
+psycopg2-binary   # connect to PostGIS
+sqlalchemy
+
+# Extras for analysis
+scikit-learn
+scipy
+
+# Developer quality of life
+black
+isort
